@@ -1,0 +1,11 @@
+﻿dataset/
+nnunetv2/
+*.nii
+*.nii.gz
+*.pth
+*.pkl
+*.npy
+*.npz
+__pycache__/
+.ipynb_checkpoints/
+.venv/
