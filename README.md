@@ -92,9 +92,9 @@ BMEG_591Q_Final_Project/
 |---|---|---|
 | Code and folder structure | This repo | Reproducing from scratch |
 | Original datasets | Official sources listed in [Section 2](#2-datasets) | Reproducing from scratch |
-| Converted nnU-Net data and trained models | Download from Zenodo ([link]) | Skipping the conversion and training steps |
+| Converted nnU-Net data and trained models | Download from [Zenodo](https://zenodo.org/records/24825228) | Skipping the conversion and training steps |
 
-The produced nnU-Net folders are available on Zenodo. Download the zip files and extract them so that the folder layout in [Section 4](#4-folder-layout) is respected.
+The produced nnU-Net folders are available on [Zenodo](https://zenodo.org/records/24825228). Download the zip files and extract them so that the folder layout in [Section 4](#4-folder-layout) is respected.
 
 **Windows (PowerShell):**
 ```powershell
